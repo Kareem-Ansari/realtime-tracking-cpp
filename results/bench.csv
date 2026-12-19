@@ -5,3 +5,11 @@ Apple M4,file (paced),models/yolo11n_fp32.onnx,pipeline,drop,0,795,795,0,10.0,22
 Apple M4,file,models/yolo11n_int8.onnx,pipeline,block,0,795,795,0,75.1,79.3,82.4,0.56,0.31,11.84,0.47,0.020,0.00
 Apple M4,file,models/yolo11n_int8.onnx,sequential,none,0,795,795,0,63.1,15.8,16.1,0.35,0.45,14.86,0.49,0.006,0.00
 Apple M4,file (paced),models/yolo11n_int8.onnx,pipeline,drop,0,795,795,0,10.0,19.8,21.8,0.64,0.43,18.72,0.66,0.009,0.00
+Raspberry Pi 5,file,models/yolo11n_fp32.onnx,pipeline,block,0,795,795,0,5.7,1045.4,1066.7,2.03,5.52,167.11,1.35,0.020,0.00
+Raspberry Pi 5,file,models/yolo11n_fp32.onnx,sequential,none,0,795,795,0,5.8,170.7,173.8,1.93,4.69,164.47,1.36,0.019,0.00
+Raspberry Pi 5,file (paced),models/yolo11n_fp32.onnx,pipeline,drop,0,795,460,335,5.7,525.9,569.2,2.47,4.40,168.27,1.35,0.021,0.00
+Raspberry Pi 5,file,models/yolo11n_int8.onnx,pipeline,block,0,795,795,0,12.7,466.3,475.5,2.09,5.57,70.07,1.44,0.021,0.00
+Raspberry Pi 5,file,models/yolo11n_int8.onnx,sequential,none,0,795,795,0,12.7,76.5,77.7,1.97,5.18,69.79,1.47,0.021,0.00
+Raspberry Pi 5,file (paced),models/yolo11n_int8.onnx,pipeline,drop,0,795,795,0,10.0,75.0,76.1,1.95,4.31,69.20,1.43,0.021,0.00
+Raspberry Pi 5 (queue 1),file (paced),models/yolo11n_fp32.onnx,pipeline,drop,0,795,456,339,5.7,225.0,268.9,2.26,4.37,168.35,1.34,0.021,0.00
+Raspberry Pi 5 (queue 1),file (paced),models/yolo11n_int8.onnx,pipeline,drop,0,795,795,0,10.0,74.9,76.6,1.98,4.29,69.12,1.43,0.020,0.00
