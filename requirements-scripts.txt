@@ -1,0 +1,7 @@
+# Only for preparing the model (scripts/export_model.py, scripts/quantize_int8.py).
+# The pipeline itself is C++.
+ultralytics
+onnx
+onnxruntime
+opencv-python
+numpy

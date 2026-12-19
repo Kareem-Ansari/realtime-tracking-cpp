@@ -1,0 +1,24 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  thread-sanitizer:
+    # The queue is the only shared state between threads, so its tests run
+    # under ThreadSanitizer, which fails the job on any data race.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y libeigen3-dev
+      - run: cmake -S . -B build-tsan -DSANITIZE_THREAD=ON -DBUILD_PIPELINE=OFF
+      - run: cmake --build build-tsan -j
+      - run: ./build-tsan/test_queue
+
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y libeigen3-dev libopencv-dev
+      - run: bash scripts/build.sh

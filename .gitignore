@@ -1,0 +1,11 @@
+build/
+build-*/
+third_party/
+videos/
+models/
+results/*.mp4
+.venv/
+__pycache__/
+.DS_Store
+*.pt
+*.onnx
